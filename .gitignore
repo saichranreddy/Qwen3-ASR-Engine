@@ -1,0 +1,11 @@
+.venv/
+weights/
+weights_hf/
+eval/
+results/
+logs/
+__pycache__/
+*.pyc
+*.log
+.cache/
+research/
